@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Alumni Connect - MVP</title>
+	<meta name="description" content="College Alumni–Student Networking Platform MVP" />
+	<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230A66C2'/><text x='50' y='58' font-size='52' text-anchor='middle' fill='white' font-family='Arial'>A</text></svg>">
+	<link rel="stylesheet" href="./styles.css" />
+	<script src="./data.js" defer></script>
+	<script src="./app.js" defer></script>
+</head>
+<body>
+	<header class="header">
+		<div class="container header__inner">
+			<a class="brand" href="#login" aria-label="Alumni Connect Home">
+				<span class="brand__logo">🎓</span>
+				<span class="brand__text">SIT Alumni Connect</span>
+			</a>
+			<nav class="nav">
+				<a href="#alumni-directory" class="nav__link">Find Alumni</a>
+				<a href="#student-dashboard" class="nav__link">Student Dashboard</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="main">
+		<div id="app" class="container"></div>
+	</main>
+
+	<footer class="footer">
+		<div class="container footer__inner">
+			<div>© <span id="year"></span> Springfield Institute of Technology</div>
+			<div class="footer__links">
+				<a href="#alumni-directory">Directory</a>
+				<a href="#login">Login</a>
+			</div>
+		</div>
+	</footer>
+</body>
+</html>
+
+
